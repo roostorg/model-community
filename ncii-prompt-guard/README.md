@@ -12,14 +12,14 @@ Both load through the standard `transformers` text-classification pipeline, and 
 ## Links
 
 - [NCII Prompt Guard collection on Hugging Face](https://huggingface.co/collections/hfmlsoc/ncii-prompt-guard)
-- [Testing Space: compare model behavior at different thresholds](https://huggingface.co/spaces/yjernite/ncii-guard-family-compare)
+- [Testing Space: compare model behavior at different thresholds](https://huggingface.co/spaces/hfmlsoc/ncii-guard-family-compare)
 - [Context article: NCII risk factors, governance, and technical mitigations](https://huggingface.co/datasets/hfmlsoc/ncii-guardrails-article)
 
 ### Helpful Resources
 
 - [Training, validation, and test data: NCII Prompt Guard Dataset](https://huggingface.co/datasets/hfmlsoc/ncii-prompt-guard-data) (gated, access on request)
 - [Per-group bias and disparate-impact evaluation](https://huggingface.co/hfmlsoc/ncii-prompt-guard-3c#bias-and-disparate-impact) (in the model cards)
-- [Embedding atlas of the training and evaluation data](https://huggingface.co/spaces/yjernite/ncii-guard-embedding-atlas)
+- [Embedding atlas of the training and evaluation data](https://huggingface.co/spaces/hfmlsoc/ncii-guard-embedding-atlas)
 - [Example deployment on an image-to-video demo Space](https://huggingface.co/spaces/MiniMaxAI/MiniMax-H3-Turbo-Lora/commit/4e2a3d474f8f13a1c16a45f5048bfcc119a762e1)
 - [ncii-light-guard-v01](https://huggingface.co/hfmlsoc/ncii-light-guard-v01): previous binary model, superseded by the 3-class/5-class family
 
